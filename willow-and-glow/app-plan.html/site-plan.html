@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Willow & Glow Site Plan</title>
+		<meta 
+			name="description" 
+			content="Explore the Willow & Glow website project plan, including its luxury reed diffuser collection, design and features."
+		>
+		<link type="text/css" rel="stylesheet" href="site-plan.css" />
+		<link rel="icon" href="favicon.ico" type="image/x-icon">
+	</head>
+
+	<body>
+		<header>
+			<h1>Willow & Glow Project Plan</h1>
+			<h2>Leanne Leatitagaloa</h2>
+			<h2>WDD 131.01</h2>
+			<!-- In the header above, add the name or your site, your name and class number. 
+             For example if you are in section 3 you would put WDD 131.03 -->
+		</header>
+		<main>
+			
+			<hr />
+			<h2>Overview</h2>
+			<h3>Purpose</h3>
+			<p>Help customers create a fragrant and rejuvenating ambience in their home or 
+                business with our statement diffusers. Provide a custom experience with their 
+                own signature scent.</p>
+			<!-- change this -->
+
+			<h3>Audience</h3>
+			<p>For all home and business owners who want to craft an inviting aroma filled 
+                space.</p>
+			<!-- change this -->
+
+			<h3>Dynamic elements</h3>
+			<p>JavaScript will be used to create an automatic image carousel in the hero section 
+				of the home page. An array will store the image filenames, and a timer will 
+				automatically change the displayed image at regular intervals, showcasing 
+				different reed diffuser products and lifestyle images.
+				
+				On the Shop Page, event listeners will respond to guest interactions, such as 
+				adding products to a shopping cart, filtering products by fragrance type and 
+				dynamically updating the cart quantity and total price.</p>
+			<!-- change this -->
+
+			<hr/>
+			<h2>Branding</h2>
+			<h3>Website Logo</h3>
+			<!-- Replace this with some sort of logo for your site.  A logo can be as simple as 
+			 the name of your site in a nice font :) -->
+			<img src="../images/logo.png" alt="Willow & Glow logo"/>
+			<hr />
+			<h2>Style Guide</h2>
+
+			<h3>Color Palette</h3>
+			<!--  The colors you choose for a website are one of the most important decisions 
+			  you will make. Follow the instructions on the activity in iLearn then return and 
+			  replace the color codes below with the hex color codes (the 6 digit numbers that 
+			  show at the bottom of each color) for the colors you have chosen below.  You 
+			  should have at least 2 colors but do not have to fill in all 4 if you do not need 
+			  them.  -->
+
+			<!-- Copy and paste the URL to your finished palette below Make sure to paste it 
+			 into both spots -->
+			Palette URL:
+			<a
+				href="https://coolors.co/807271-a99b9a-d9d8d2-262626"
+				target="_blank"
+				>https://coolors.co/807271-a99b9a-d9d8d2-262626</a
+			>
+
+			<table class="colors">
+				<tbody>
+					<tr>
+						<th>Primary</th>
+						<th>Secondary</th>
+						<th>Accent 1</th>
+						<th>Accent 2</th>
+					</tr>
+					<!-- Replace the numbers in the boxes below with your hex color codes. 
+					 Then switch to the site-plan.css file and change your colors there as 
+					 well. -->
+					<tr>
+						<td class="primary">#807271</td>
+						<td class="secondary">#a99b9a</td>
+						<td class="accent1">#d9d8d2</td>
+						<td class="accent2">#262626</td>
+					</tr>
+				</tbody>
+			</table>
+			<h3>Typography</h3>
+				<p>
+					<strong>Heading Font:</strong> Playfair Display<br>
+					<strong>Font:</strong> Arial<br>
+				</p>
+			<h3>Pseudocode for your project</h3>
+			<section>
+				<h3>Home Page Pseudocode</h3>
+				<p>
+					START<br><br>
+					DISPLAY navigation bar<br>
+					DISPLAY hero section<br>
+					DISPLAY first lifestyle image<br>
+					DISPLAY SHOP button<br><br>
+					CREATE array containing hero image filenames<br>
+					SET current image to first image<br><br>
+					EVERY 4 seconds:<br>
+					&nbsp;&nbsp; MOVE to next image in array<br>
+					&nbsp;&nbsp; IF last image is reached<br>
+					&nbsp;&nbsp;&nbsp;&nbsp; RETURN to first image<br>
+					&nbsp;&nbsp; END IF<br>
+					&nbsp;&nbsp; UPDATE displayed hero image<br>
+					END EVERY<br><br>
+					DISPLAY introductory content<br>
+					DISPLAY footer<br><br>
+					END
+				</p>
+			</section>
+			<section>
+				<h3>Shop Page Pseudocode</h3>
+				<p>
+					START<br><br>
+					DISPLAY navigation bar<br>
+					DISPLAY shop heading<br><br>
+					FOR EACH reed diffuser product:<br>
+					&nbsp;&nbsp; DISPLAY product image<br>
+					&nbsp;&nbsp; DISPLAY product name<br>
+					&nbsp;&nbsp; DISPLAY product description<br>
+					&nbsp;&nbsp; DISPLAY product price<br>
+					END FOR<br><br>
+					DISPLAY footer<br><br>
+					END
+				</p>
+			</section>
+			<section>
+				<h3>Content</h3>
+					<p>
+						Luxury reed diffusers thoughtfully and locally crafted to create your
+						welcoming sanctuary.<br>					
+						<strong>Timeless Fragrance</strong><br>
+						Sophisticated scents designed to linger beautifully throughout your
+						home.<br>
+						<strong>Crafted with Care</strong><br>
+						Premium ingredients and elegant vessels that become statement pieces
+						in any room.<br>
+						<strong>Personalised Luxury</strong><br>
+						Create your own exclusive fragrance blend through our bespoke scent
+						design service.
+					</p>
+					<article>
+						<img src="../images/lemongrass.png" alt="Lemongrass reed diffuser">
+						<p>
+							<strong>Lemongrass</strong><br>
+							A bright and refreshing blend of crisp lemongrass and citrus notes
+							that fills your space with an uplifting, clean, and invigorating
+							aroma.<br>
+							$79.95
+						</p>
+					</article>
+					<article>
+						<img src="../images/sea-salt-sage.png" alt="Sea Salt and Sage reed diffuser">
+						<p>
+							<strong>Sea Salt &amp; Sage</strong><br>
+							A refreshing blend of crisp sea salt and earthy sage that evokes
+							the calm, rejuvenating feeling of a coastal escape.<br>
+							$79.95
+						</p>
+					</article>
+					<article>
+						<img src="../images/french-lavender.png" alt="French Lavender reed diffuser">
+						<p>
+							<strong>French Lavender</strong><br>
+							A timeless blend of fragrant French lavender with soft herbal
+							notes, creating a soothing and relaxing atmosphere for any space.<br>
+							$79.95
+						</p>
+					</article>
+					<article>
+						<img src="../images/coconut-lime.png" alt="Coconut and Lime reed diffuser">
+						<p>
+							<strong>Coconut &amp; Lime</strong><br>
+							A vibrant blend of creamy coconut and zesty lime that brings a
+							fresh, tropical warmth to your home.<br>
+							$79.95
+						</p>
+					</article>
+			</section>
+			<h3>Wireframes</h3>
+			<p>
+				<img src="../images/wireframe-home.png" alt="Wireframe showing the Willow & Glow home page layout">
+				<img src="../images/wireframe-shop.png" alt="Wireframe showing the Willow & Glow shop page layout">
+			</p>
+			<p>
+				The home page will feature an automatic image carousel displaying four lifestyle 
+				images of Willow & Glow reed diffusers. The images will change every four seconds 
+				to showcase the products and create visual interest. The page will introduce the 
+				brand and its luxury home fragrance range, using a neutral colour palette and 
+				minimalist design to create an elegant aesthetic. A SHOP button will direct 
+				guests to the product collection, while social media links will provide access 
+				to the brand's Instagram and Facebook pages. The website will also be responsive 
+				to accommodate different screen sizes.
+			</p>
+			<p>
+				The shop page will display the Willow & Glow reed diffuser collection in a 
+				two-column product grid. Each product will feature an image, product name, 
+				description and price. Guests will be able to select products to view additional 
+				information, including fragrance notes and product details. The page will 
+				maintain the minimalist luxury aesthetic and neutral colour palette established 
+				on the home page. The navigation header and footer will remain consistent 
+				across both pages, providing easy access to other sections of the website. 
+				The layout will also be responsive to accommodate different screen sizes.
+			</p>
+		</main>
+	</body>
+</html>
