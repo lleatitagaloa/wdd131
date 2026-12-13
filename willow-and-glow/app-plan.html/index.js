@@ -1,10 +1,10 @@
 
 // Home page image carousel
 const heroImages = [
-    "../images/diffuser-foyer.jpeg",
-    "../images/diffuser-bathroom.jpeg",
-    "../images/diffuser-bedroom.jpeg",
-    "../images/diffuser-kitchen.jpeg"
+    "../images/diffuser-foyer.webp",
+    "../images/diffuser-bathroom.webp",
+    "../images/diffuser-bedroom.webp",
+    "../images/diffuser-kitchen.webp"
 ];
 
 let currentImage = 0;
