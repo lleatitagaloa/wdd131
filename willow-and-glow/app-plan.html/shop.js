@@ -68,19 +68,23 @@ function updateCart() {
 }
 
 // Open shopping cart
-cartButton.addEventListener("click", () => {
-    cartModal.showModal();
-});
-
+if (cartButton) {
+    cartButton.addEventListener("click", () => {
+        cartModal.showModal();
+    });
+}
 // Close shopping cart
-closeCart.addEventListener("click", () => {
-    cartModal.close();
-});
-
+if (closeCart) {
+    closeCart.addEventListener("click", () => {
+        cartModal.close();
+    });
+}
 // Clear shopping cart
-clearCartButton.addEventListener("click", () => {
-    cart.length = 0;
-    updateCart();
-});
+if (clearCartButton) {
+    clearCartButton.addEventListener("click", () => {
+        cart.length = 0;
+        updateCart();
+    });
+}
 
 updateCart();
