@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the Willow & Glow luxury reed diffuser collection.">
+    <title>Willow & Glow | Shop</title>
+    <link type="text/css" rel="stylesheet" href="shop.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <script src="shop.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="../images/logo-image.png" alt="Willow & Glow">
+        </a>
+        <h1>Willow & Glow</h1>
+        <nav>
+            <a href="shop.html">SHOP</a>
+            <a href="index.html#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+       <button id="cart-button" type="button" aria-label="Open shopping cart">
+            <img src="../images/bag-icon.png" alt="Shopping bag">
+            (<span id="cart-quantity">0</span>)
+        </button>
+    </header>
+    <main>
+        <section class="product-grid">
+            <article class="product">
+                <img src="../images/lemongrass.jpeg"
+                    alt="Willow & Glow Lemongrass reed diffuser">
+                <section class="product-details">
+                    <h2>Lemongrass</h2>
+                    <p>
+                        A bright and refreshing blend of crisp lemongrass
+                        and citrus notes that fills your space with an
+                        uplifting, clean, and invigorating aroma.
+                    </p>
+                    <button 
+                        class="price add-to-cart" 
+                        type="button"
+                        data-name="Lemongrass" 
+                        data-price="79.95">
+                        $79.95
+                    </button>
+                </section>
+            </article>
+            <article class="product">
+                <img src="../images/sea-salt-sage.jpeg"
+                    alt="Willow & Glow Sea Salt and Sage reed diffuser">
+                <section class="product-details">
+                    <h2>Sea Salt &amp; Sage</h2>
+                    <p>
+                        A refreshing blend of crisp sea salt and earthy
+                        sage that evokes the calm, rejuvenating feeling
+                        of a coastal escape.
+                    </p>
+                    <button 
+                        class="price add-to-cart" 
+                        type="button"
+                        data-name="Sea Salt & Sage" 
+                        data-price="79.95">
+                        $79.95
+                    </button>
+                </section>
+            </article>
+            <article class="product">
+                <img src="../images/french-lavender.jpeg"
+                    alt="Willow & Glow French Lavender reed diffuser">
+                <section class="product-details">
+                    <h2>French Lavender</h2>
+                    <p>
+                        A timeless blend of fragrant French lavender
+                        with soft herbal notes, creating a soothing
+                        and relaxing atmosphere for any space.
+                    </p>
+                    <button 
+                        class="price add-to-cart" 
+                        type="button"
+                        data-name="French Lavender" 
+                        data-price="79.95">
+                        $79.95
+                    </button>
+                </section>
+            </article>
+            <article class="product">
+                <img src="../images/coconut-lime.jpeg"
+                    alt="Willow & Glow Coconut and Lime reed diffuser">
+                <section class="product-details">
+                    <h2>Coconut &amp; Lime</h2>
+                    <p>
+                        A vibrant blend of creamy coconut and zesty
+                        lime that brings a fresh, tropical warmth
+                        to your home.
+                    </p>
+                    <button 
+                        class="price add-to-cart" 
+                        type="button"
+                        data-name="Coconut & Lime" 
+                        data-price="79.95">
+                        $79.95
+                    </button>
+                </section>
+            </article>
+        </section>
+    </main>
+    <footer id="contact">
+        <nav>
+            <a href="shop.html">SHOP</a>
+            <a href="index.html#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+        <section class="social-links">
+            <a href="https://www.instagram.com/">INSTAGRAM</a>
+            <a href="https://www.facebook.com/">FACEBOOK</a>
+        </section>
+    </footer>
+    <dialog id="cart-modal" class="cart-modal">
+        <h2>Your Shopping Cart</h2>
+        <ul id="cart-items"></ul>
+        <p>Quantity: <span id="cart-modal-quantity">0</span></p>
+        <p>Total: $<span id="cart-total">0.00</span></p>
+        <section class="cart-actions">
+            <button id="clear-cart" type="button">CLEAR CART</button>
+            <button id="close-cart" type="button">CONTINUE SHOPPING</button>
+        </section>
+    </dialog>
+</body>
+</html>
